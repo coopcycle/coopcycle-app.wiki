@@ -16,12 +16,15 @@ In the Emulator Controls tab, you can set the location manually, or load GPX fil
 
 You can test remote push notifications on the Android emulator. 
 
-⚠️ You need to create **an AVD with Google APIs**
+### 1. Create an AVD with Google APIs
 
 When creating an AVD, at the step _Select a system image_, choose _x86 Images_, and make sure to choose an image where the _Target_ column says _Android XXX (Google APIs)_
 
 The app has been successfully tested with Oreo - API Level 26 - Android 8.0
 
-To receive notifications, [setup a Firebase account to download google-services.json](https://firebase.google.com/docs/android/setup)You will need to copy it to the `android/app` folder
+### 2. Setup Firebase
+
+1. [Setup a Firebase account to download google-services.json](https://firebase.google.com/docs/android/setup)
+2. Copy `google-services.json` to the `android/app` folder
 
 To test it on a local CoopCycle instance running in Docker, you will also need to [configure FCM](https://github.com/coopcycle/coopcycle-web/wiki/Developing#configuring-firebase-cloud-messaging)
