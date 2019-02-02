@@ -19,5 +19,5 @@ To simulate a ride with a [GPX file](https://mapstogpx.com/mobiledev.php), you w
 The app is configured to handle [deep links](https://facebook.github.io/react-native/docs/linking), i.e it is able to open some links directly. At the moment, it is configured to open registration confirmation links, but more links may be added in the future. 
 
 ```
-xcrun simctl openurl booted coopcycle://register/confirm/iTMb-abcdef123456
+xcrun simctl openurl booted coopcycle://register/confirm/abcdef123456
 ```
