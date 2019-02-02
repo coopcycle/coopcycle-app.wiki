@@ -13,3 +13,11 @@ To simulate a ride with a [GPX file](https://mapstogpx.com/mobiledev.php), you w
 - Go to _Product > Scheme > Edit Scheme_
 - In the _Options_ tab, check _"Enable Location Simulation"_, and choose the GPX file in the _"Default Location"_ dropdown
 - Click on _Product > Run_ to launch the emulator again. 
+
+## Testing deep linking
+
+The app is configured to handle [deep links](https://facebook.github.io/react-native/docs/linking), i.e it is able to open some links directly. At the moment, it is configured to open registration confirmation links, but more links may be added in the future. 
+
+```
+xcrun simctl openurl booted coopcycle://register/confirm/iTMb-abcdef123456
+```
