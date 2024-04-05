@@ -27,4 +27,4 @@ The app has been successfully tested with Oreo - API Level 26 - Android 8.0
 1. [Setup a Firebase account to download google-services.json](https://firebase.google.com/docs/android/setup)
 2. Copy `google-services.json` to the `android/app` folder
 
-To test it on a local CoopCycle instance running in Docker, you will also need to [configure FCM](https://github.com/coopcycle/coopcycle-web/wiki/Developing#configuring-firebase-cloud-messaging)
+To test it on a local CoopCycle instance running in Docker, you will also need to [configure FCM](https://github.com/coopcycle/coopcycle-web/wiki/Developing#testing-push-notifications)
