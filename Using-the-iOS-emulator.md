@@ -21,3 +21,5 @@ The app is configured to handle [deep links](https://facebook.github.io/react-na
 ```
 xcrun simctl openurl booted coopcycle://register/confirm/abcdef123456
 ```
+
+Also check [React Navigation docs](https://reactnavigation.org/docs/deep-linking/#testing-deep-links) on how to test deep links. 
